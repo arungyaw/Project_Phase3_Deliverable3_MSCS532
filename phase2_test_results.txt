@@ -4,3 +4,4 @@ Test 3 Passed: Category search returned 3 Electronics products.
 Test 4 Passed: Price range search returned correct products.
 Test 5 Passed: Restock priority returned USB Cable first.
 Test 6 Passed: Quantity update changed restock priority correctly.
+Test 7 Passed: Product deletion removed SKU003 correctly.

@@ -1,0 +1,9 @@
+Stress Test 1 Passed: Duplicate SKU was rejected.
+Stress Test 2 Passed: Missing SKU returned None.
+Stress Test 3 Passed: Missing category returned empty list.
+Stress Test 4 Passed: Invalid price range returned empty list.
+Stress Test 5 Passed: Duplicate prices were handled correctly.
+Stress Test 6 Passed: Reorder level of 0 did not cause division error.
+Stress Test 7 Passed: Negative quantity was rejected.
+Stress Test 8 Passed: Product deletion worked correctly.
+Stress Test 9 Passed: Large dataset of 5,000 products worked correctly.
